@@ -1,0 +1,437 @@
+
+
+
+
+
+@media (max-width: 1200px) {
+  .navigation > li {
+    margin: 0 11px;
+  }
+  .service .item:before {
+    left: 0;
+    right: 0;
+  }
+  .main-footer .contact-column .instagram li {
+    margin-bottom: 10px;
+  }
+}
+
+
+@media (min-width: 992px) {
+
+}
+
+@media (min-width: 992px) {
+  .mobile-menu {
+      display: none;
+  }  
+}
+@media (max-width: 991px) {
+
+  .testimonial-item .author{
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  .testimonial-style2 .testimonial-item .content{
+    margin: auto;
+  }
+   /*=================== mobile-menu ======================*/
+   .common_no_pad{
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .main-logo {
+    width: 65%;
+    margin: 0px 0 0px;
+}
+
+   .menu-column{
+    padding: 10px 0;
+    background: #262262;
+  }
+
+  /* .main-menu {
+    padding-bottom: 20px;
+  } */
+
+  .navigation {
+    display: none;
+  } 
+
+  .main-menu .collapse {
+    border: 0px;
+    max-height: 300px;
+    display: none !important;
+    overflow: auto !important;
+  } 
+
+  .main-menu .collapse.in, 
+  .main-menu .collapsing {
+    display: block !important;
+  } 
+
+  .main-menu .navbar-header{
+    padding: 0px 0px;
+    float: none;
+    text-align: right;
+  }  
+
+  .main-menu .navbar-toggle {
+    float: right;
+    margin: 0;
+    display: block;
+    padding: 0;
+    /* position: absolute; */
+    right: 0;
+    /* top: -73px; */
+    border: 3px solid #ed1c24;
+    padding: 6px;
+    background: #ed1c24;
+    color: #fff;
+    margin-right: 20px;
+}
+
+  .main-menu .navbar-toggle .icon-bar {
+    background: #fff;
+    width: 30px;
+  }  
+  /*=================================menu=======================*/
+
+
+  .menu-column .social-icon {
+      right: 60px;
+      top: -38px;
+  }
+
+  .brand-logo .award-column li {
+    margin-bottom: 25px;
+  }
+
+  .practice-list {
+    border: 0px;
+    margin-top: 40px;
+  }
+
+  .mainmenu-area.stricky-fixed .main-menu .navbar-toggle,
+  .mainmenu-area.stricky-fixed .menu-column .social-icon {
+    top: -56px;
+  }
+  .mainmenu-area.stricky-fixed .main-menu {
+    padding-bottom: 0px;
+  }
+
+
+
+}
+
+@media (max-width: 992px) {
+
+
+
+}
+
+@media (max-width: 768px) {
+
+
+
+}
+
+@media (max-width: 767px) {
+    .section-title h3{
+        font-size:20px;
+    }
+    /*new css*/
+    .brand-logo .award-column li{
+        margin-right:0px;
+    }
+    .contact_page h3{
+        text-align:center;
+    }
+    .call-out .new_btn{
+                display:flex;
+        justify-content:center !important;
+    }
+    .paramedical-bottom{
+        text-align:center;
+    }
+    .download-link{
+        text-align:center;
+        margin-top:10px;
+    }
+    .hotel_management{
+        margin-top:30px;
+    }
+    .section-title .decor:before{
+        left: 160px;
+    }
+    .footer_new{
+        padding: 0px 0 30px;
+    }
+    .pad_about {
+        padding:20px;
+    }
+    .our_mission{
+        padding:5px;
+    }
+    .our_mission .why_con {
+        margin-bottom:20px;
+    }
+    .about_page .who_flex{
+        flex-direction:column;
+    }
+    .about_page .content{
+        margin-top:30px;
+    }
+    .inner-banner{
+        padding: 5px 0;
+    }
+    .footer_new .practice-list{
+        padding-left:10px !important;
+    }
+    .award-column ul{
+        text-align:center;
+    }
+    .brand-carousel  .owl-item{
+        text-align:center;
+    }
+    .call-out h2{
+        font-size:20px;
+        text-align:center;
+    }
+    .call-out .call-out-button{
+        text-align:center !important;
+    }
+    .section-title h3{
+        text-align:center;
+    }
+    .about_section_home .read_more_bt{
+        margin-top:20px;
+        text-align:center;
+        margin-bottom:20px;
+    }
+    
+    
+    /*new css end*/
+  .nav_side_content .search_option form {
+    left: 0;
+  }
+  .brand-logo .award-column {
+    padding-left: 0px;
+    border: none;
+    margin-top: 90px;
+  }
+  .brand-logo .owl-theme .owl-nav {
+    margin-top: 30px;
+    text-align:center;
+  }
+  .brand-logo {
+    padding-bottom: 0px;
+  }
+  .default-blog .img-box a,
+  .default-blog .img-box img {
+    width: 100%;
+    
+  }
+}
+
+@media (max-width: 550px) {
+  .main-logo {
+    margin: 10px 0px 5px;
+	max-width:80%;
+	width: 65%;
+  margin: auto;
+  }
+  .thm-btn1{
+    display: none;
+  }
+  .menu-column{
+    padding: 10px 0;
+    background: #262262;
+  }
+  .top-bar .topbar-info {
+    position: relative;
+    float: none;
+    text-align: center;
+    width: 100%;
+    background: #00b7f1;
+    margin: 0;
+    display: inline-block;
+  }
+  .top-bar .topbar-info:before,
+  .top-bar .topbar-info:after {
+    display: none;
+  }
+  .nav_side_content {
+    position: relative;
+    display: inline-block;
+    position: absolute;
+    bottom: -115px;
+    z-index: 999;
+  }
+  .nav_side_content .search_option form {
+    right: 0;
+  }
+  .main-menu {
+    padding: 0px;
+  }
+  .mainmenu-area.stricky-fixed {
+    position: relative;
+    animation: infinite;
+    transition: 0px;
+  }
+  .common_no_pad{
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .main-menu .navbar-toggle {
+    float: right;
+    margin: 0;
+    display: block;
+    padding: 0;
+    /* position: absolute; */
+    right: 0;
+    /* top: -73px; */
+    border: 3px solid #ed1c24;
+    padding: 6px;
+    background: #ed1c24;
+    color: #fff;
+    margin-right: 20px;
+}
+}
+
+@media (max-width: 650px) {
+    .mainmenu-area .contact-details{
+        display:none;
+    }
+    .unique-selling-section .unique-selling-content{
+        flex-wrap:wrap;
+        margin:auto;
+        gap:10px !important;
+        width:100%;
+        justify-content:center;
+    }
+    .unique-selling-section .item{
+        justify-content:center;
+        width:45%;
+        padding:5px;
+    }
+    .unique-selling-section .item h1{
+        font-size:18px;
+    }
+    .unique-selling-section{
+        padding:50px 0px 0px 0px;
+    }
+    .course-overview .item .image{
+        height:200px;
+    }
+    .about_section_home .about_img{
+        height:300px;
+    }
+    .course-overview .item .content{
+        padding:20px 0px;
+    }
+    .course-overview .item .content h1{
+        font-size:20px;
+    }
+    .read_more_bt a{
+        padding:10px 20px;
+    }
+    .recuiters-section .row{
+        flex-wrap:wrap;
+    }
+    .recuiters-section .image{
+        width:130px;
+        margin-bottom:20px;
+    }
+    .home-event-section h1{
+        padding:15px 0px 25px 0px;
+        font-size:20px;
+    }
+    .home-blog-section .blog-item .read_more_bt{
+        display:flex;
+        justify-content:center;
+    }
+    .home-blog-section .blog-item {
+        text-align:center;
+        margin-bottom:30px;
+    }
+    .mainmenu-area .display-flex-center{
+        flex-direction:column;
+    }
+    .main-logo{
+        max-width:100%;
+        width:100%;
+    }
+    .home-event-section .image{
+        margin-bottom:20px;
+    }
+    .home-enquiryform .form{
+        padding:20px;
+    }
+    .home-enquiryform label{
+        width:100%;
+    }
+        .home-enquiryform input{
+        width:100%;
+    }
+        .home-enquiryform select{
+        width:100%;
+    }
+    .about-breadcrumb h1 {
+    font-size: 15px;
+    max-width: 100%;
+    line-height: 25px;
+    padding:10px 0px;
+}
+.about_page .image-box{
+    margin-bottom:20px;
+}
+.our_mission .why_con{
+    height:auto;
+}
+.about_page_shape_future .item{
+    width:100%;
+}
+.abou_page_cta .thm-btn{
+    margin-top:20px;
+}
+.new_about_page_contents .abou_h2{
+    font-size:25px;
+}
+.course_page_new .item{
+    width:100%;
+    text-align:center;
+}
+.abou_page_cta p{
+    text-align:center;
+}
+.abou_h2{
+    font-size:25px;
+}
+.why_choose_new{
+    padding:0px 10px;
+}
+.course_page_new .item h1{
+    font-size:16px !important;
+    padding:10px;
+}
+.course_highlishgts_coursepage .container-fluid{
+    padding:0px 10px !important;
+}
+.home-enquiryform .row{
+   flex-direction:column;
+}
+.home-enquiryform .form{
+    width:100%;
+}
+}
+
+@media (max-width: 550px) {
+
+}
+@media (max-width: 420px) {
+
+}
+
+
